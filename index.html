@@ -55,47 +55,48 @@
 
 .top-brand{display:flex;align-items:center;gap:8px;letter-spacing:0}.top-brand strong{font-family:Galmuri11,monospace;font-weight:900;font-size:20px;line-height:1;letter-spacing:-.07em;color:#fff0fb;-webkit-text-stroke:1px #87589f;text-shadow:0 2px #d976ba,1px 3px #715da8;transform:skew(-7deg)}.top-brand .hearts{font-size:15px;-webkit-text-stroke:.4px #b94d8c;text-shadow:0 1px #fff}@media(max-width:650px){.top-brand strong{font-size:18px}.top-brand .hearts{font-size:12px}}
 
-/* Retro web browser: quiet document area, arcade title intact */
-body{background-color:#c1d9eb;background-image:linear-gradient(#ffffff40 1px,transparent 1px),linear-gradient(90deg,#ffffff40 1px,transparent 1px);background-size:32px 32px}
-.shell{border:1px solid #748db5;border-radius:6px;box-shadow:0 9px 30px #52678230,0 0 0 3px #ffffffa0}
-.bar{background:linear-gradient(#e5ecfa,#b8cbea);border-bottom:1px solid #8da6cc;padding:8px 12px;color:#35466d;font-size:12px}
-.lights{letter-spacing:4px}
-.browser-tools{display:flex;align-items:center;gap:7px;background:#e8eef7;border-bottom:1px solid #bac9df;padding:8px 13px;color:#53688d;font-size:12px}
-.browser-tools button{width:30px;height:29px;border:1px solid #b0bfd4;background:linear-gradient(#fff,#dce6f5);color:#445c89;border-radius:3px;padding:0}
-.browser-tools button:disabled{opacity:.45;cursor:default}
-.browser-address{display:flex;align-items:center;gap:8px;flex:1;min-width:0;background:#fff;border:1px solid #b2c2da;padding:6px 9px;box-shadow:inset 0 1px 2px #7486ab20}
-.browser-address span:last-child{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.screen nav{max-width:none;margin:0;background:#e0e9f6;border-bottom:1px solid #a8b9d5;padding:8px 16px;gap:5px;position:relative;z-index:2}
-.screen nav button{box-shadow:none;border:1px solid #b0bfd8;background:#f5f8fd;color:#52668e;border-radius:3px;padding:8px 4px;font-size:12px;transition:background .15s}
-.screen nav button:hover,.screen nav button.active{transform:none;background:#fce3ef;border-color:#d6a0c6;color:#77466d}
-.screen:not(:has(#home.on)){background:#fcfdff;color:#344563}
-.screen:not(:has(#home.on)):before,.screen:not(:has(#home.on)) .gridfloor,.screen:not(:has(#home.on)) .particles{display:none}
-.page:not(#home){padding:26px 32px 20px}
-.page:not(#home) .title{color:#52638f;font-size:23px;border-bottom:1px solid #d6dfed;padding-bottom:10px;margin:0 0 18px}
-.page:not(#home) .title:not(h1){font-size:19px;margin-top:24px}
-.page:not(#home) .window,.profile,.cmdwindow{background:#fff;border:1px solid #c6d3e6;box-shadow:none;border-radius:3px}
-.page:not(#home) .window h3,.bio h3{color:#62629a}
-.page:not(#home) .routeintro,.page:not(#home) .route-result,.sectionlabel{color:#64769b}
-.route,.route:nth-child(2){background:#f3f7fc;border:1px solid #bdcde3;box-shadow:none;border-radius:3px;gap:9px}
-.route:hover,.route.active{transform:none;background:#fff1f8;box-shadow:0 0 0 1px #d4a0c4;border-color:#d4a0c4}
-.route-icon{font-size:31px;filter:none;color:#9d76b0}
-.route-cta{background:#e6def3;color:#66528c;border:1px solid #c8b8dd;padding:7px}
-.char{box-shadow:none;border:1px solid #c1cfe3;background:#f1f5fb;border-radius:3px}
-.char.active,.char:hover{background:#fbe3f0;border-color:#d8acd0}
-.bio section{border:0;border-top:1px solid #dce4ef;background:transparent;padding:12px 3px}
-.tile,.statguide article,.rankstrip span,.fameladder div,.settingrows>div,.modelcards>div,.skillgrid>div,.clearconditions>div,.cmdsub div{border:1px solid #d3ddeb;background:#f2f6fc}
-.mapdetail{border:1px solid #d3ddeb;background:#f5f3fa}
-.page:not(#home) .pixel,.floor,.room,.cmdtab,.cmdbutton{box-shadow:none;border-width:1px;background:#edf3fb;color:#536589;border-radius:3px}
-.page:not(#home) .pixel.active,.floor.active,.room.active,.cmdtab.active,.cmdbutton:hover{background:#fce3ef;border-color:#d7a5c9;color:#77466d}
-.cmdintro,.cmdstatus{background:#eef3fa}
-.cmdheader{background:linear-gradient(#edf3fc,#d9e5f5)}
-.cmdcard{border-color:#d3ddeb}
-.traithero{background:#f1edf9;color:#45476d;border:1px solid #d4c9e8}
-.traithero h2{color:#75619e}
-.screen:not(:has(#home.on)) .arcade-center strong,.screen:not(:has(#home.on)) .arcade-center small{color:#65769a}
-.screen:not(:has(#home.on)) .joystick{box-shadow:none;border:1px solid #b9c8df;background:#edf3fb}
-@media(max-width:650px){.browser-tools{padding:6px 8px;font-size:10px}.browser-tools button{width:27px;height:27px}.screen nav{padding:7px;gap:4px}.screen nav button{padding:7px 2px;font-size:10px}.page:not(#home){padding:16px 12px 12px}.page:not(#home) .title{font-size:19px}.page:not(#home) .title:not(h1){font-size:16px}.route-icon{font-size:26px}}
-</style></head><body><main class="wrap"><header class="top" style="justify-content:flex-end"><span>▰▰▰ 100%</span></header><div class="shell"><div class="bar"><span>▣ STEP UP! — Web Browser</span><span class="lights">─ □ ×</span></div><div class="browser-tools"><button id="webBack" aria-label="이전 페이지">◀</button><button id="webNext" aria-label="다음 페이지">▶</button><button data-page="home" aria-label="타이틀">⌂</button><div class="browser-address"><span>▣</span><span id="webAddress">stepup://title</span></div></div><div class="screen"><div class="gridfloor"></div><div class="particles" aria-hidden="true"></div><div class="boot" id="boot" aria-hidden="true"><div><strong class="boot-logo">STEP UP!</strong><small>LOADING GAME DATA...</small><span class="loadbar"></span></div></div><nav aria-label="게임 메뉴"><button class="active" data-page="home">⌂ TITLE</button><button data-page="story">▤ STORY</button><button data-page="characters">♥ CHARACTERS</button><button data-page="player">♡ PLAYER</button><button data-page="map">▧ MAP</button><button data-page="system">▦ SYSTEM</button><button data-page="commands">⌨ COMMAND</button><button data-page="setting">⚙ SETTING</button><button data-page="persona">♡ PERSONA</button></nav>
+/* Y2K game window — one coherent palette, no browser toolbar */
+.shell{border:2px solid #6079ad;box-shadow:4px 5px 0 #789ac255,0 0 0 3px #f5faff;border-radius:9px}
+.bar{background:linear-gradient(100deg,#f6c4e3,#d5d5fa 55%,#b6ddf4);border-bottom:1px solid #8099c9}
+.screen nav{max-width:none;padding:13px 20px 12px;gap:7px;background:#c4d4f5;border-bottom:1px solid #91a5d2}
+.screen nav button{background:linear-gradient(#f1f5ff,#d9e4fb);color:#4d5689;border:1px solid #90a4d0;border-radius:3px;box-shadow:0 2px #869bc9;padding:10px 4px;font-weight:bold}
+.screen nav button:hover,.screen nav button.active{background:linear-gradient(#ffe6f5,#f4bbdf);color:#7b477b;border-color:#c98bb9;box-shadow:0 2px #c397c9;transform:none}
+.screen nav button:active{transform:translateY(1px);box-shadow:none}
+.screen:has(#home.on):after{display:none}
+#home .hero{position:relative}
+#home .hero:after{content:'';position:absolute;inset:0;pointer-events:none;background:repeating-linear-gradient(0deg,transparent 0 3px,#0a123c0d 3px 4px);z-index:3}
+.screen:not(:has(#home.on)){background:#e2e8fa;color:#34466e}
+.screen:not(:has(#home.on)):before{background:linear-gradient(145deg,#f3e5f5,#e0eafa 65%,#d3e7f7)}
+.screen:not(:has(#home.on)) .gridfloor,.screen:not(:has(#home.on)) .particles{display:none}
+.page:not(#home){margin:18px 23px 8px;padding:0 18px 18px;background:#f3f6ff;border:1px solid #a5b6df;border-radius:5px;box-shadow:0 3px 0 #aabade44;overflow:hidden}
+.page:not(#home)>h1.title{margin:0 -18px 18px;padding:11px 17px;background:linear-gradient(100deg,#e9ceef,#c7daf6);border-bottom:1px solid #a5b6df;color:#505b91;font-size:19px;letter-spacing:.5px}
+.page:not(#home)>h1.title::after{content:'─  □';float:right;font-size:12px;color:#7084b6;letter-spacing:3px}
+.page:not(#home) h2.title{color:#695a98;font-size:19px;margin:20px 0 8px}
+.page:not(#home) .window,.profile,.cmdwindow{background:#fbfcff;border:1px solid #bccae6;border-radius:3px;box-shadow:none}
+.page:not(#home) .window{padding:17px}
+.page:not(#home) .window h3{color:#69568e}
+.routeintro,.route-result,.page:not(#home) .hint,.sectionlabel{color:#6b78a5}
+.routes{gap:12px}
+.route,.route:nth-child(2){background:linear-gradient(145deg,#fff2f9,#e5edfd);border:1px solid #bca9d9;box-shadow:0 2px #c5b6de;border-radius:4px;padding:14px;gap:8px}
+.route:nth-child(2){background:linear-gradient(145deg,#eaf8ff,#ede6fa)}
+.route[data-route="2"]{background:linear-gradient(145deg,#f6edff,#e6f4fd)}
+.route:hover,.route.active{transform:translateY(-2px);border-color:#c67fb6;box-shadow:0 3px #e9aad5}
+.route-icon{font-size:34px;filter:none}
+.route-cta{background:#dcd3f2;border:1px solid #baaddc;color:#65518d;padding:8px}
+.char{box-shadow:none;border:1px solid #b4c6e6;background:#e7effd;border-radius:3px}
+.char.active,.char:hover{background:#fce1f2;border-color:#d1a1ca}
+.bio section{border:0;border-top:1px solid #d5dfef;background:transparent;padding:10px 3px}
+.tile,.statguide article,.rankstrip span,.fameladder div,.settingrows>div,.modelcards>div,.clearconditions>div,.cmdsub div{border-width:1px;background:#edf2fc;border-color:#c4d1e9}
+.mapdetail{border:1px solid #c5c6e6;background:#f2eef9}
+.page:not(#home) .pixel,.floor,.room,.cmdtab,.cmdbutton{box-shadow:none;border-width:1px;border-radius:3px;background:#e9effb;color:#526594}
+.page:not(#home) .pixel.active,.floor.active,.room.active,.cmdtab.active,.cmdbutton:hover{background:#fbd9ed;border-color:#d4a0c8;color:#794e81}
+.cmdintro,.cmdstatus{background:#e9effb}
+.cmdheader{background:linear-gradient(90deg,#dce6fa,#eedbf3);border-width:1px}
+.cmdcard{border-color:#d0daef}
+.screen:not(:has(#home.on)) .arcade-center strong,.screen:not(:has(#home.on)) .arcade-center small{color:#596c9b}
+.screen:not(:has(#home.on)) .joystick{border:1px solid #9eb1d9;box-shadow:0 2px #a6b5d9}
+@media(max-width:650px){.screen nav{padding:9px 8px;gap:5px}.screen nav button{font-size:11px;padding:8px 2px}.page:not(#home){margin:12px 8px 6px;padding:0 10px 12px}.page:not(#home)>h1.title{margin:0 -10px 13px;padding:10px;font-size:16px}.page:not(#home) .window{padding:12px}.page:not(#home) h2.title{font-size:16px}.route-icon{font-size:28px}.route{padding:12px}.screen:not(:has(#home.on)) .arcade-controls{padding-bottom:12px}}
+</style></head><body><main class="wrap"><header class="top" style="justify-content:flex-end"><span>▰▰▰ 100%</span></header><div class="shell"><div class="bar"><span>▣ STEPUP.EXE</span><span class="lights">─ □ ×</span></div><div class="screen"><div class="gridfloor"></div><div class="particles" aria-hidden="true"></div><div class="boot" id="boot" aria-hidden="true"><div><strong class="boot-logo">STEP UP!</strong><small>LOADING GAME DATA...</small><span class="loadbar"></span></div></div><nav aria-label="게임 메뉴"><button class="active" data-page="home">⌂ TITLE</button><button data-page="story">▤ STORY</button><button data-page="characters">♥ CHARACTERS</button><button data-page="player">♡ PLAYER</button><button data-page="map">▧ MAP</button><button data-page="system">▦ SYSTEM</button><button data-page="commands">⌨ COMMAND</button><button data-page="setting">⚙ SETTING</button><button data-page="persona">♡ PERSONA</button></nav>
 <section class="page on" id="home"><div class="hero"><div class="eyebrow">✦ IDOL SURVIVAL SIMULATOR ✦</div><div class="logo">STEP UP!</div><div class="subtitle">망돌 살아남기 시뮬레이터</div><div class="stars">✧ ✦ ✧</div><p>팔로워 100명. 실패한 데뷔곡.<br>그리고, 다시 시작할 수 없는 마지막 기회.</p><button class="pixel start" data-page="story">▶ START GAME</button><div class="hint flash">PRESS START TO EXPLORE</div></div></section>
 <section class="page" id="story"><h1 class="title">▤ GAME STORY</h1><div class="window" style="margin-bottom:24px"><h3>✦ ABOUT STEP UP</h3><p style="margin-bottom:0;word-break:keep-all">게임 《STEP UP》은 플레이어가 직접 기획사를 설립하고 멤버를 영입하여 무명의 신인 그룹을 세계 최고의 아이돌로 성장시키는 아이돌 육성 시뮬레이션 게임입니다.</p></div><aside class="creator-error"><div class="creator-error-head"><span>⚠ FATAL EXCEPTION</span><span>CREATOR // ACCESS GRANTED</span></div><div class="creator-lines"><p data-glitch="여기로 왜 끌려왔냐고?">여기로 왜 끌려왔냐고?</p><p data-glitch="그 멤버를 가지고도 실패한 게 흥미로워서?">그 멤버를 가지고도 실패한 게 흥미로워서?</p></div><div class="creator-error-foot">ERR_0xNULL · UNKNOWN ENTITY <span>▮</span></div></aside><h2 class="title">SELECT YOUR ROUTE</h2><p class="routeintro">새로운 게임을 시작하시겠습니까? 세이브 슬롯을 선택하세요.</p><div class="routes">
 <button class="route" data-route="0"><span class="slot">SAVE SLOT 01 <i>● READY</i></span><span class="route-icon">♫</span><strong>정신 차리니 망돌</strong><span class="route-sub">AFTER DEBUT · 100 FOLLOWERS</span><span class="route-copy">데뷔곡 《파인애플 러버》로 망한 그룹의 일곱 번째 멤버로 빙의했습니다. 공식 SNS 팔로워는 고작 100명. 과연 망돌의 기적을 만들어낼 수 있을까요? 멤버들은 당신을 원래 있던 멤버로 생각합니다.</span><span class="route-cta">SELECT ♡</span></button>
@@ -120,13 +121,7 @@ if(c[4]){const stats=document.createElement('div');stats.className='statlist';c[
 if(c[5]){const skills=document.createElement('div');skills.className='skillgrid';skills.innerHTML='<div><small>✦ 고유 특성 / PASSIVE</small><strong>'+c[5]+'</strong></div><div><small>♥ 연계 스킬 / LINK SKILL</small><strong>'+c[6]+'</strong></div>';profile.append(skills)}
 const bio=document.createElement('div');bio.className='bio';[['외형',c[7]],['성격',c[8]],['기타',c[9]]].forEach(([label,value])=>{if(value){const x=document.createElement('section');x.innerHTML='<h3>▸ '+label+'</h3><p>'+value+'</p>';bio.append(x)}});profile.append(bio);if(i===7){const notice=document.createElement('div');notice.className='systemnotice';notice.innerHTML='<small>▣ SYSTEM MESSAGE</small><p>플레이어님, 기억하시나요?<br>‘유밝을’은 당신이 게임에서 대충 지어 준 이름입니다.<br>다만 본인에게는 태어날 때부터 사용해 온 정상적인 본명입니다.</p><span>▶</span>';profile.append(notice)}if(!matchMedia('(prefers-reduced-motion: reduce)').matches)profile.animate([{opacity:.35,transform:'translateY(5px) scale(.985)'},{opacity:1,transform:'none'}],{duration:260,easing:'ease-out'});}
 chars.forEach((c,i)=>{if(i===0||i===6){const label=document.createElement('div');label.className='sectionlabel';label.textContent=i===0?'MAIN MEMBERS / 06':'SUPPORT / 02';roster.append(label)}const b=document.createElement('button');b.className='char';b.append(picture(c[0],'thumb'));const t=document.createElement('span');t.innerHTML=c[0]+'<small>'+c[1]+'</small>';b.append(t);b.onclick=()=>select(i);roster.append(b)});select(0);
-function go(id){updateBrowser(id);document.querySelectorAll('.page').forEach(p=>{p.classList.remove('slide-prev','slide-next');p.classList.toggle('on',p.id===id)});document.querySelectorAll('nav button').forEach(b=>{b.classList.toggle('active',b.dataset.page===id);b.setAttribute('aria-current',b.dataset.page===id?'page':'false')});}document.querySelectorAll('[data-page]').forEach(b=>b.onclick=()=>go(b.dataset.page));
-const browserPages=Array.from(document.querySelectorAll('nav [data-page]'),b=>b.dataset.page);
-function updateBrowser(id){const pages=Array.from(document.querySelectorAll('nav [data-page]'),b=>b.dataset.page);let n=pages.indexOf(id);document.getElementById('webAddress').textContent='stepup://'+(id==='home'?'title':id);document.getElementById('webBack').disabled=n<=0;document.getElementById('webNext').disabled=n>=pages.length-1;}
-function browserMove(delta){let n=browserPages.indexOf(document.querySelector('.page.on').id)+delta;if(browserPages[n])go(browserPages[n]);}
-document.getElementById('webBack').onclick=()=>browserMove(-1);
-document.getElementById('webNext').onclick=()=>browserMove(1);
-updateBrowser('home');
+function go(id){document.querySelectorAll('.page').forEach(p=>{p.classList.remove('slide-prev','slide-next');p.classList.toggle('on',p.id===id)});document.querySelectorAll('nav button').forEach(b=>{b.classList.toggle('active',b.dataset.page===id);b.setAttribute('aria-current',b.dataset.page===id?'page':'false')});}document.querySelectorAll('[data-page]').forEach(b=>b.onclick=()=>go(b.dataset.page));
 const particles=document.querySelector('.particles');for(let i=0;i<24;i++){const s=document.createElement('span');s.textContent=i%3===0?'✦':i%3===1?'·':'♡';s.style.left=((i*37+11)%97)+'%';s.style.top=((i*23+7)%95)+'%';s.style.fontSize=(8+i%5*3)+'px';s.style.animationDelay=(i%7*.27)+'s';particles.append(s)}
 document.querySelectorAll('.route').forEach((b,i)=>b.addEventListener('click',()=>{document.querySelectorAll('.route').forEach(x=>{x.classList.toggle('active',x===b);x.setAttribute('aria-pressed',String(x===b))});document.getElementById('routeResult').textContent='♡ SAVE SLOT 0'+(i+1)+' SELECTED · '+['정신 차리니 망돌','데뷔 직전 중소돌','FREE MODE'][i]+''}));
 document.querySelectorAll('[data-map]').forEach(b=>b.onclick=()=>{document.querySelectorAll('[data-map]').forEach(x=>x.classList.toggle('active',x===b));document.querySelectorAll('.map-panel').forEach(x=>x.hidden=x.id!==b.dataset.map)});
